@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Card
+  m_EditorClassIdentifier: 
+  m_GroupName: Card
+  m_GUID: 39238f967572c2e46aa9656c050d3bca
+  m_SerializeEntries:
+  - m_GUID: 41707265f48ad0e4fa1589ff0fc88cbf
+    m_Address: "\u529B\u91CF\u62F3\u5957"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4eed427e8998e52498b206d78dc0b03b
+    m_Address: "\u4F5C\u5922"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4fa32cf049044bd4eb6bd41e7efe2b00
+    m_Address: "\u7FFB\u66F8"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7da54a958d4a20a46b936f605966fcc9
+    m_Address: "\u653B\u64CA"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5ec1af79feea59418e25d3ad8a6f651
+    m_Address: "\u9632\u79A6"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5671060666c9ed4da38b78ee61f8ba1
+    m_Address: "\u860B\u679C"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - CardData
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 27d466e78077fc04e90d66eacab7fe76, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 4d1b79eb5b2aa934f892e991a228328a, type: 2}
+    - {fileID: 11400000, guid: 80e9b627473887b4d984738e043b4af9, type: 2}

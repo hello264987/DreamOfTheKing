@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0c3c993229cbe4ea1af4eeb7885e93, type: 3}
+  m_Name: NewGame Library
+  m_EditorClassIdentifier: 
+  CardLibraryList:
+  - cardData: {fileID: 11400000, guid: 7da54a958d4a20a46b936f605966fcc9, type: 2}
+    amount: 3
+  - cardData: {fileID: 11400000, guid: d5671060666c9ed4da38b78ee61f8ba1, type: 2}
+    amount: 1
+  - cardData: {fileID: 11400000, guid: 41707265f48ad0e4fa1589ff0fc88cbf, type: 2}
+    amount: 1
+  - cardData: {fileID: 11400000, guid: c5ec1af79feea59418e25d3ad8a6f651, type: 2}
+    amount: 3
+  - cardData: {fileID: 11400000, guid: 4fa32cf049044bd4eb6bd41e7efe2b00, type: 2}
+    amount: 2
